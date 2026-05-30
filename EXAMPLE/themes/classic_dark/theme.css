@@ -1,0 +1,22 @@
+:host {
+  --lp-font: Georgia, "Times New Roman", serif;
+  --lp-editor-max-width: 900px;
+  --primary: #e8e0d2;
+  --secondary: #aaa196;
+  --accent: #42a5f5;
+  --danger: #ff7b72;
+  --surface: #24211d;
+  --bg: #171512;
+  --border: #3f3931;
+  --toolbar-bg: rgba(36,33,29,.96);
+  --toolbar-border: #3f3931;
+  --panel-bg: rgba(36,33,29,.98);
+  --input-bg: #1b1815;
+  --button-bg: #34302a;
+  --button-hover: rgba(66,165,245,.14);
+  --editor-border: #3f3931;
+  --editor-radius: 6px;
+  --lp-toolbar-radius: 6px;
+  --shadow-editor: 0 4px 18px rgba(0,0,0,.35);
+  --shadow-lg: 0 12px 38px rgba(0,0,0,.48);
+}

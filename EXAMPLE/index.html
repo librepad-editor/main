@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LibrePad embed smoke test</title>
+  <link rel="icon" href="data:," />
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, sans-serif; background: #f6f8fc; color: #101116; }
+    .page { max-width: 1120px; margin: 0 auto; padding: 28px 16px 90px; }
+    .note { color: #626b7a; line-height: 1.55; margin: 0 0 14px; }
+    #librepad-demo { min-height: 700px; }
+  </style>
+</head>
+<body>
+  <main class="page">
+
+    <div id="librepad-demo">
+<p>Fast online editor.</p>
+<p>No noise. Just writing.</p>
+<p>LibrePad is a lightweight web editor focused on speed, clean UX, and simple text editing without unnecessary complexity.</p> </div>
+  </main>
+
+  <script src="https://YOUR_COMAIN.com/librepad.js"></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      window.librepadDemo = new window.LibrePad({
+        areaId: '#librepad-demo',
+        assetsPath: '/',
+        language: 'en',
+        theme: 'classic',
+        themeMode: 'light',
+        commentsApiPath: 'https://YOUR_COMAIN.com/api.php',
+        imageUploadPath: 'https://YOUR_COMAIN.com/upload-image.php',
+        documentId: 'compiled-demo-document',
+        user: {
+    id: 7,
+    firstName: 'Ivan',
+    lastName: 'Petrov'
+  },
+        voiceInput: true
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+:host {
+  --lp-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+  --lp-editor-max-width: 920px;
+  --primary: #e8ecf5;
+  --secondary: #9aa4b6;
+  --accent: #4a9eff;
+  --danger: #ff6b5f;
+  --surface: #171a22;
+  --bg: #0d0f15;
+  --border: rgba(255,255,255,.10);
+  --toolbar-bg: rgba(23,26,34,.88);
+  --toolbar-border: rgba(255,255,255,.10);
+  --panel-bg: rgba(23,26,34,.96);
+  --input-bg: #11141b;
+  --button-bg: #242a36;
+  --button-hover: rgba(74,158,255,.12);
+  --editor-border: rgba(74,158,255,.18);
+  --editor-radius: 22px;
+  --shadow-editor: 0 18px 60px rgba(0,0,0,.30);
+  --shadow-lg: 0 18px 54px rgba(0,0,0,.42);
+  --comment-anchor-bg: rgba(74,158,255,.18);
+  --comment-anchor-active-bg: rgba(74,158,255,.30);
+}
